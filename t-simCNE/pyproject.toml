@@ -1,0 +1,35 @@
+[project]
+name = "tsimcne"
+dynamic = ["version"]
+description = "Visualization tool for unsupervised image visualization (ICLR 2023)"
+authors = [
+    {name = "Jan Niklas Böhm", email = "jan-niklas.boehm@uni-tuebingen.de"},
+]
+dependencies = [
+    "torch",
+    "torchvision",
+    "lightning",
+    "numpy",
+    "pillow",
+]
+requires-python = ">=3.10"
+license = {text = "EUPL"}
+readme = "readme.md"
+
+[project.urls]
+homepage = "https://github.com/berenslab/t-simcne"
+documentation = "https://t-simcne.readthedocs.io/en/latest"
+
+
+[tool]
+[tool.pdm]
+# [tool.pdm.build]
+# package-dir = "tsimcne"
+
+[tool.pdm.version]
+source = "file"
+path = "tsimcne/__init__.py"
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
