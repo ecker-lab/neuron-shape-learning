@@ -1,0 +1,22 @@
+name: implicit_env
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.9
+  - pytorch==1.9.0
+  - cudatoolkit=10.2
+  - torchvision
+  - numpy=1.20.3
+  - matplotlib=3.4.2
+  - configargparse
+  - timm
+  - tensorboard
+  - tqdm
+  - cudatoolkit-dev=11.4.0
+  - scikit-learn=0.24.2
+  - plyfile
+  - scikit-image=0.18.1
+  - cython
+  - trimesh
