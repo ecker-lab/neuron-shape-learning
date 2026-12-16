@@ -63,9 +63,11 @@ This repository builds upon it with slight alterations to match the model result
 
 If you use the code, please cite the dissertation in which the manuscript in preparation about this project is published:
 ```text
-@article{hansel2025learning,
-  title={Learning the shape of neurons: Representation learning, generative modeling and hierarchical clustering},
-  author={Hansel, Laura},
-  year={2025}
+@phdthesis{hansel2025learning,
+  title  = {Learning the shape of neurons: Representation learning, generative modeling and hierarchical clustering},
+  author = {Hansel, Laura},
+  school = {Georg-August-Universit{\"a}t G{\"o}ttingen},
+  year   = {2025},
+  doi    = {10.53846/goediss-11691}
 }
 ```

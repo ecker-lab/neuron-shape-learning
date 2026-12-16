@@ -1,4 +1,4 @@
-# Morph-MAE
+# Point-MAE
 
 This repo is based on "Masked Autoencoders for Point Cloud Self-supervised Learning", [ECCV 2022](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136620591.pdf), [ArXiv](https://arxiv.org/abs/2203.06604).
 We apply the method to neuronal morphology data.
@@ -30,26 +30,26 @@ pip install --upgrade https://github.com/unlimblue/KNN_CUDA/releases/download/0.
 
 We use neuronal morphologies from MICrONS project. The dataset is structured as:
 ```
-│pcs_v7_volume_rotation/
-├──coords/
-├──splits-2025-02-28/
-│   ├──train.npy
-│   ├──val.npy
-│   ├──test.npy
-├──labels_splits_80-10-10/
-│   ├──train.npy
-│   ├──val.npy
-│   ├──test.npy
-├──df_labels_Microns_v7.pkl
-├──df_labels_spine_densitites.pkl
-├──idsplit2soma.pkl
-├──normalizing_constants.pkl
-├──.......
+pcs_v7_volume_rotation/
+├── coords/
+├── splits-2025-02-28/
+│   ├── train.npy
+│   ├── val.npy
+│   ├── test.npy
+├── labels_splits_80-10-10/
+│   ├── train.npy
+│   ├── val.npy
+│   ├── test.npy
+├── df_labels_Microns_v7.pkl
+├── df_labels_spine_densitites.pkl
+├── idsplit2soma.pkl
+├── normalizing_constants.pkl
+├── ...
 ```
 
 
 ## 4. Point-MAE Training
-To pretrain Point-MAE on ShapeNet training set, run the following command. If you want to try different models or masking ratios etc., first create a new config file, and pass its path to --config.
+To pretrain Point-MAE on the training set, run the following command. If you want to try different models or masking ratios etc., first create a new config file, and pass its path to --config.
 
 ```
 CUDA_VISIBLE_DEVICES=<GPU> python main.py --config cfgs/pretrain.yaml --exp_name <output_file_name>
